@@ -1,60 +1,20 @@
-# sreelakshmip
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-Hello! I am Sreelakshmi, a student interested in software development and technology. I am building my skills in programming, Git, GitHub, APIs, and modern development tools through hands-on projects and assignments. This repository contains my learning work and demonstrates my progress in using version control and software development practices.
+# Run and deploy your AI Studio app
 
-## Projects
+This contains everything you need to run your app locally.
 
-### GitHub Learning Repository
-A beginner project demonstrating Git and GitHub version control workflows.
+View your app in AI Studio: https://ai.studio/apps/8de70496-bf32-45ff-a7ae-d76ba36cb15a
 
-### API Learning Project
-A practice project using Node.js, npm, Axios, and API requests
-### Node.js Axios API Project
+## Run Locally
 
-A beginner project that uses Node.js and Axios to fetch sample post data from a public API.
-
-**Technologies:** Node.js, JavaScript, Axios, npm.
-
-**Features:**
-- Sends GET requests using Axios.
-- Fetches sample post data.
-- Displays API response in the terminal.
-- Handles API errors.
-
-**Execution:**
-
-1. Install Node.js.
-2. Clone or download the repository.
-3. Open the project folder in VS Code.
-4. Open the terminal.
-5. Run `npm install`.
-6. Run `node api.js`.
-7. View the API response in the terminal.
-## Technologies Used
-
-- **Node.js** – JavaScript runtime environment.
-- **npm** – Package management.
-- **Axios** – Making API requests.
-- **Git and GitHub** – Version control and repository management.
-
-## Features
-
-- Demonstrates basic Git and GitHub workflows.
-- Provides practice with Node.js and npm.
-- Demonstrates API requests using Axios.
-- Helps develop software development skills.
-
-## Execution Instructions
-
-1. Install Node.js.
-2. Clone or download the repository.
-3. Open the project folder in VS Code.
-4. Open the terminal.
-5. Run `npm install`.
-6. Run `node api.js`.
-7. View the API response in the terminal.
+**Prerequisites:**  Node.js
 
 
-## Conclusion
-
-This repository demonstrates my learning and practical experience with Git, GitHub, Node.js, npm, and Axios..
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

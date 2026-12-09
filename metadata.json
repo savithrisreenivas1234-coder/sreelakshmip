@@ -1,0 +1,6 @@
+{
+  "name": "My To-Do List",
+  "description": "A clean, modern, and beginner-friendly To-Do List web application with localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
