@@ -1,0 +1,12 @@
+{
+  "name": "axios-api-project",
+  "version": "1.0.0",
+  "description": "A beginner project for learning API requests using Axios",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js"
+  },
+  "dependencies": {
+    "axios": "^1.22.0"
+  }
+}
