@@ -18,3 +18,8 @@ View your app in AI Studio: https://ai.studio/apps/8de70496-bf32-45ff-a7ae-d76ba
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+   ## Assignment 6 - Git Practice
+
+This project was updated using Google Antigravity.
+
+Git commands were used for version control and collaboration.
